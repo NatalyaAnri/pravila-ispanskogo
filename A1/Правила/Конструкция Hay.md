@@ -61,3 +61,6 @@
 - [Предлоги места](Предлоги%20места.md) — описание того, что и где находится
 - [Отрицание](Отрицание.md) — *no hay* и отрицательные слова
 - [Глагол Tener](Глагол%20Tener.md) — сравнение безличного *hay que* и личного *tener que*
+- [Pretérito Imperfecto (A2)](../../A2/Правила/Pretérito%20Imperfecto.md) — прошедшая форма *había* для описаний
+- [Indefinido vs Imperfecto (A2)](../../A2/Правила/Indefinido%20vs%20Imperfecto.md) — разница между *había* (фон) и *hubo* (событие)
+- [Futuro Simple (A2)](../../A2/Правила/Futuro%20Simple.md) — будущая форма *habrá*

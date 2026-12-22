@@ -54,3 +54,5 @@
 - [Глагол Tener](Глагол%20Tener.md) — выражения *tener mucho frío / mucha hambre*
 - [Глагол Gustar](Глагол%20Gustar.md) — усиление *me gusta mucho*
 - [Конструкция Hay](Конструкция%20Hay.md) — *hay mucho / mucha / muchos / muchas*
+- [Степени сравнения (A2)](../../A2/Правила/Степени%20сравнения.md) — *tan / tanto... como* и усиление *mucho mejor*
+- [Неопределённые слова (A2)](../../A2/Правила/Неопределённые%20слова%20%28algo,%20alguien,%20algún%29.md) — слова количества *bastante, demasiado, todo, varios*

@@ -74,3 +74,6 @@
 - [Количественные числительные](Количественные%20числительные.md) — числа для обозначения возраста
 - [Конструкция Hay](Конструкция%20Hay.md) — сравнение *tener que* и *hay que*
 - [Глагол Estar](Глагол%20Estar.md) — временные состояния с прилагательными (*estoy cansado*) vs с *tener* (*tengo sueño*)
+- [Глагольные перифразы A2](../../A2/Правила/Глагольные%20перифразы%20A2.md) — *tener que* рядом с *deber, soler, acabar de, dejar de*
+- [Pretérito Indefinido — неправильные глаголы (A2)](../../A2/Правила/Pretérito%20Indefinido%20—%20неправильные%20глаголы.md) — основа *tuv-* (*tuve, tuvo*)
+- [Condicional Simple (A2)](../../A2/Правила/Condicional%20Simple%20%28база%20A2%29.md) — советы через *tendrías que*

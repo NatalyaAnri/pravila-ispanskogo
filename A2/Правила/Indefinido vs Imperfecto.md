@@ -64,3 +64,5 @@
 - [Pretérito Indefinido — неправильные глаголы](Pretérito%20Indefinido%20—%20неправильные%20глаголы.md) — неправильные формы Indefinido
 - [Pretérito Imperfecto](Pretérito%20Imperfecto.md) — формы и маркеры Imperfecto
 - [Perfecto vs Indefinido](Perfecto%20vs%20Indefinido.md) — выбор между *he hecho* и *hice*
+- [Конструкция Estar + герундий (A1)](../../A1/Правила/Конструкция%20Estar%20+%20герундий.md) — фоновое *estaba + герундий* в прерванном действии
+- [Конструкция Hay (A1)](../../A1/Правила/Конструкция%20Hay.md) — разница между *había* и *hubo*
