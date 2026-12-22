@@ -1,0 +1,349 @@
+el equipaje	багаж
+la tarjeta de embarque	посадочный талон
+la puerta de embarque	выход на посадку
+el pasaporte	паспорт
+el visado	виза
+la aduana	таможня
+el retraso	задержка (рейса, поезда)
+la escala	пересадка (на самолёт)
+la reserva	бронь, бронирование
+la recepción	ресепшен, стойка регистрации
+la habitación doble	двухместный номер
+la habitación individual	одноместный номер
+la media pensión	полупансион
+la pensión completa	полный пансион
+el hostal	небольшой отель, хостел
+la excursión	экскурсия
+el guía	гид
+la guía	путеводитель
+el recuerdo	сувенир, воспоминание
+el paisaje	пейзаж
+el seguro de viaje	туристическая страховка
+reservar	бронировать
+facturar	сдавать багаж
+despegar	взлетать
+aterrizar	приземляться
+alojarse	останавливаться (в отеле)
+cancelar	отменять (бронь, рейс)
+hacer la maleta	собирать чемодан
+perder	опаздывать на рейс / терять багаж
+disfrutar	наслаждаться
+¿Está incluido el desayuno?	Завтрак включён?
+el aire acondicionado	кондиционер
+la calefacción	отопление
+Hacer turismo	Осматривать достопримечательности
+la mudanza	переезд
+el contrato	договор
+la fianza	залог, депозит
+el propietario	владелец, арендодатель
+el inquilino	арендатор, жилец
+la inquilina	арендатор, жилец (женщина)
+el compañero de piso	сосед по квартире
+los gastos	коммунальные расходы
+la factura	счёт (квитанция)
+el electrodoméstico	бытовой прибор
+el lavavajillas	посудомоечная машина
+el horno	духовка
+el microondas	микроволновка
+el grifo	кран (водопроводный)
+la avería	поломка, неисправность
+el anuncio	объявление
+las afueras	пригород, окраина
+la planta baja	первый (цокольный) этаж
+el ático	мансарда, пентхаус
+mudarse	переезжать
+compartir	делить (квартиру, расходы)
+firmar	подписывать
+arreglar	чинить, ремонтировать
+romperse	ломаться
+funcionar	работать (о технике)
+ahorrar	экономить, копить
+decorar	украшать
+amueblar	обставлять мебелью
+amueblado	с мебелью
+sin amueblar	без мебели
+exterior	с окнами на улицу
+interior	с окнами во двор
+ruidoso	шумный
+silencioso	тихий
+Se alquila	Сдаётся
+Se vende	Продаётся
+el empleo	работа, занятость
+el currículum	резюме
+la entrevista	собеседование, интервью
+la experiencia	опыт
+el sueldo	зарплата
+la jornada completa	полный рабочий день
+la media jornada	полставки
+el teletrabajo	удалённая работа
+el compañero	коллега (мужчина)
+la compañera	коллега (женщина)
+el cliente	клиент
+la clienta	клиентка
+el proyecto	проект
+el informe	отчёт
+la tarea	задача
+el plazo	срок, дедлайн
+el paro	безработица
+la baja	больничный
+el autónomo	самозанятый, фрилансер
+la autónoma	самозанятая, фрилансер (женщина)
+solicitar	подавать заявку
+contratar	нанимать на работу
+despedir	увольнять
+dejar el trabajo	увольняться по собственному желанию
+ganar	зарабатывать
+cobrar	получать зарплату / брать оплату
+entregar	сдавать (отчёт, проект)
+organizar	организовывать
+dirigir	руководить, управлять
+jubilarse	выходить на пенсию
+Trabajar en equipo	Работать в команде
+estar de vacaciones	быть в отпуске
+estar de baja	быть на больничном
+Hacer horas extras	Работать сверхурочно
+la carrera	специальность, обучение в вузе
+el título	диплом, сертификат
+la beca	стипендия, грант
+la asignatura	учебный предмет
+la nota	оценка, балл
+los deberes	домашнее задание
+los apuntes	конспект, записи
+el diccionario	словарь
+la gramática	грамматика
+el vocabulario	словарный запас, лексика
+la pronunciación	произношение
+el acento	акцент, ударение
+el nivel	уровень
+el error	ошибка
+la duda	сомнение, вопрос
+el intercambio	языковой обмен
+aprobar	сдать (экзамен)
+suspender	провалить (экзамен)
+repasar	повторять (материал)
+memorizar	запоминать, заучивать
+traducir	переводить
+corregir	исправлять
+mejorar	улучшать(ся)
+cometer	совершать (ошибку)
+asistir	посещать (занятия, лекции)
+conseguir	добиваться, получать
+sacar buena nota	получить хорошую оценку
+sacar mala nota	получить плохую оценку
+Prestar atención	Быть внимательным, обращать внимание
+De memoria	Наизусть
+la receta	рецепт
+el ingrediente	ингредиент
+la cebolla	лук
+el ajo	чеснок
+la pimienta	перец (специя)
+la mantequilla	сливочное масло
+la harina	мука
+el marisco	морепродукты
+el sabor	вкус
+el tenedor	вилка
+el cuchillo	нож
+la cuchara	ложка
+la servilleta	салфетка
+la sartén	сковорода
+la olla	кастрюля
+la propina	чаевые
+la especialidad	фирменное блюдо
+dulce	сладкий
+salado	солёный
+picante	острый
+ácido	кислый
+amargo	горький
+crudo	сырой
+hecho	прожаренный, готовый
+frito	жареный
+a la plancha	на гриле / на плите без масла
+al horno	запечённый в духовке
+casero	домашний (о блюде)
+cortar	резать
+pelar	чистить (овощи, фрукты)
+mezclar	смешивать
+añadir	добавлять
+calentar	разогревать
+hervir	кипятить, варить
+freír	жарить
+servir	подавать (еду)
+recomendar	рекомендовать
+el síntoma	симптом
+el mareo	головокружение
+el dolor de cabeza	головная боль
+el dolor de garganta	боль в горле
+la herida	рана, порез
+la quemadura	ожог
+la ambulancia	скорая помощь
+las urgencias	отделение неотложной помощи
+el jarabe	сироп (от кашля)
+la pomada	мазь
+la crema	крем
+la tirita	пластырь
+el análisis	анализ
+la dieta	диета, питание
+el hábito	привычка
+el estrés	стресс
+el insomnio	бессонница
+el peso	вес
+encontrarse	чувствовать себя
+resfriarse	простужаться
+toser	кашлять
+marearse	испытывать головокружение / укачиваться
+caerse	падать
+hacerse daño	ушибиться, пораниться
+recetar	выписывать (лекарство)
+recuperarse	выздоравливать, восстанавливаться
+cuidarse	беречь себя, следить за здоровьем
+adelgazar	худеть
+engordar	поправляться
+¡Qué te mejores!	Выздоравливай!
+Estar en forma	Быть в хорошей форме
+Dejar de fumar	Бросить курить
+el móvil	мобильный телефон
+el portátil	ноутбук
+la pantalla	экран
+el teclado	клавиатура
+el ratón	компьютерная мышь
+el cargador	зарядное устройство
+la batería	батарея, заряд
+los auriculares	наушники
+la aplicación	приложение
+la página web	веб-сайт
+el enlace	ссылка
+la contraseña	пароль
+el usuario	пользователь, логин
+la red social	социальная сеть
+el mensaje	сообщение
+la videollamada	видеозвонок
+el archivo	файл
+el documento	документ
+la cobertura	мобильная связь
+el wifi	вайфай
+descargar	скачивать
+subir	загружать (в сеть), выкладывать
+enviar	отправлять
+recibir	получать
+guardar	сохранять
+borrar	удалять
+cargar	заряжать
+conectarse	подключаться
+reiniciar	перезагружать
+hacer clic	кликать
+pulsar	нажимать
+en línea	онлайн
+Quedarse sin batería	Разрядиться (о телефоне)
+ir lento	тормозить
+colgarse	зависать
+la alegría	радость
+la tristeza	грусть
+el miedo	страх
+la sorpresa	сюрприз, удивление
+la vergüenza	стыд, стеснение
+la paciencia	терпение
+la confianza	доверие, уверенность
+la amistad	дружба
+la relación	отношения
+la discusión	спор, ссора
+el consejo	совет
+el favor	одолжение
+la ilusión	радостное предвкушение, мечта
+emocionado	взволнованный (от радости), воодушевлённый
+enfadado	сердитый, обиженный
+preocupado	обеспокоенный, переживающий
+sorprendido	удивлённый
+enamorado	влюблённый
+orgulloso	гордый
+estresado	в стрессе
+cariñoso	ласковый, нежный
+educado	вежливый, воспитанный
+egoísta	эгоистичный
+sincero	искренний, честный
+optimista	оптимистичный
+pesimista	пессимистичный
+llevarse bien	хорошо ладить
+llevarse mal	плохо ладить
+enfadarse	сердиться, злиться
+preocuparse	переживать, беспокоиться
+aburrirse	скучать (испытывать скуку)
+divertirse	веселиться, хорошо проводить время
+echar de menos	скучать (по кому-то / чему-то)
+discutir	спорить, ссориться
+perdonar	прощать
+confiar	доверять
+reírse	смеяться
+sonreír	улыбаться
+llorar	плакать
+la comedia	комедия
+el drama	драма
+la película de acción	боевик
+la película de terror	фильм ужасов
+el documental	документальный фильм
+el actor	актёр
+la actriz	актриса
+el director	режиссёр (мужчина)
+la directora	режиссёр (женщина)
+el personaje	персонаж
+el argumento	сюжет
+la historia	история
+los subtítulos	субтитры
+el estreno	премьера
+la novela	роман (книга)
+el cuento	рассказ, сказка
+el escritor	писатель
+la exposición	выставка
+el cuadro	картина
+la pintura	живопись
+el espectáculo	представление
+la obra de teatro	театральная пьеса
+el escenario	сцена
+el público	публика, зрители
+las noticias	новости
+el periódico	газета
+la revista	журнал
+el artículo	статья
+tratar de	быть о чём-то (о сюжете)
+estrenar	выпускать в прокат, ставить премьеру
+actuar	играть (роль), выступать
+tocar	играть (на инструменте)
+pintar	писать красками
+dibujar	рисовать
+publicar	публиковать, издавать
+entretener	развлекать
+aplaudir	аплодировать
+Merece la pena	Стоит того
+Me pareció genial	Мне показался отличным
+Me pareció aburrida	Мне показалась скучной
+En versión original	В оригинале (с субтитрами)
+la cuenta bancaria	банковский счёт
+el cajero automático	банкомат
+la transferencia	банковский перевод
+la comisión	комиссия
+el cambio	сдача / обмен валюты
+la moneda	монета
+el billete	купюра, билет
+la oficina de correos	почтовое отделение
+el paquete	посылка
+el sobre	конверт
+el sello	марка
+la peluquería	парикмахерская
+la tintorería	химчистка
+el taller	мастерская, автосервис
+la devolución	возврат (товара, денег)
+la garantía	гарантия
+la queja	жалоба, претензия
+la cola	очередь
+el horario de atención	часы работы / приёма
+los objetos perdidos	бюро находок
+sacar	снимать (деньги)
+ingresar	вносить (деньги на счёт)
+cambiar	менять, обменивать
+devolver	возвращать (товар, долг)
+cortarse el pelo	стричься
+hacer cola	стоять в очереди
+quejarse	жаловаться
+resolver	решать (проблему)
+Quisiera...	Я хотел(а) бы... (вежливо)
+¿Tienen cambio de...?	У вас есть сдача с...?
+Sin problema	Без проблем

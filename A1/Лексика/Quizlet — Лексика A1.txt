@@ -7,7 +7,7 @@ la ciudad	город
 la dirección	адрес
 el teléfono	телефон
 el correo electrónico	электронная почта
-el idioma / la lengua	язык
+el idioma	язык
 la palabra	слово
 la pregunta	вопрос
 la respuesta	ответ
@@ -17,7 +17,7 @@ saludar	здороваться, приветствовать
 presentar	представлять, знакомить
 hablar	говорить
 preguntar	спрашивать
-responder / contestar	отвечать
+responder	отвечать
 entender	понимать
 repetir	повторять
 ayudar	помогать
@@ -26,29 +26,44 @@ decir	сказать, говорить
 Buenos días	Доброе утро / Добрый день
 Buenas tardes	Добрый день / Добрый вечер
 Buenas noches	Добрый вечер / Спокойной ночи
-Adiós / Hasta luego	Пока / До скорого
-Mucho gusto / Encantado	Очень приятно
-Por favor / Gracias / De nada	Пожалуйста / Спасибо / Не за что
-Perdón / Lo siento	Извините / Мне жаль
+Adiós	Пока
+Hasta luego	До скорого
+Mucho gusto	Очень приятно
+Por favor	Пожалуйста
+Gracias	Спасибо
+De nada	Не за что
+Perdón	Извините
+Lo siento	Мне жаль
 la familia	семья
 el padre	отец
 la madre	мать
 los padres	родители
-el hermano / la hermana	брат / сестра
-el hijo / la hija	сын / дочь
-el abuelo / la abuela	дедушка / бабушка
-el tío / la tía	дядя / тётя
-el primo / la prima	двоюродный брат / сестра
-el sobrino / la sobrina	племянник / племянница
-el marido / el esposo	муж
-la mujer / la esposa	жена / женщина
+el hermano	брат
+la hermana	сестра
+el hijo	сын
+la hija	дочь
+el abuelo	дедушка
+la abuela	бабушка
+el tío	дядя
+la tía	тётя
+el primo	двоюродный брат
+la prima	двоюродная сестра
+el sobrino	племянник
+la sobrina	племянница
+el marido	муж
+la mujer	жена, женщина
 la pareja	пара, партнёр
-el novio / la novia	парень / девушка (возлюбленные)
-el amigo / la amiga	друг / подруга
-el vecino / la vecina	сосед / соседка
+el novio	парень (возлюбленный)
+la novia	девушка (возлюбленная)
+el amigo	друг
+la amiga	подруга
+el vecino	сосед
+la vecina	соседка
 el hombre	мужчина, человек
-el niño / la niña	ребёнок (мальчик / девочка)
-el chico / la chica	парень / девушка
+el niño	мальчик, ребёнок
+la niña	девочка
+el chico	парень
+la chica	девушка
 la persona	человек, персона
 la gente	люди
 tener	иметь
@@ -58,10 +73,11 @@ conocer	знать (людей, места)
 visitar	навещать, посещать
 casarse	жениться, выходить замуж
 cuidar	заботиться, присматривать
-soltero / a	холостой / незамужняя
-casado / a	женатый / замужем
-divorciado / a	разведённый / ая
-mayor / menor	старший / младший
+soltero	холостой, незамужняя
+casado	женатый, замужем
+divorciado	разведённый
+mayor	старший
+menor	младший
 el pelo	волосы
 el ojo	глаз (глаза)
 la barba	борода
@@ -69,56 +85,71 @@ el bigote	усы
 las gafas	очки
 la sonrisa	улыбка
 el carácter	характер
-alto / a	высокий / ая
-bajo / a	невысокий / ая
-delgado / a	стройный, худой
-gordo / a	полный
+alto	высокий
+bajo	невысокий
+delgado	стройный, худой
+gordo	полный
 joven	молодой
-mayor / viejo / a	пожилой / старый
-guapo / a	красивый (о людях)
-rubio / a	светловолосый, блондин(ка)
-moreno / a	темноволосый, брюнет(ка)
-pelirrojo / a	рыжий / ая
-largo / corto	длинный / короткий
-liso / rizado	прямой / кудрявый
-simpático / a	симпатичный, приятный
-antipático / a	неприятный
+viejo	старый
+guapo	красивый (о людях)
+rubio	светловолосый, блондин(ка)
+moreno	темноволосый, брюнет(ка)
+pelirrojo	рыжий
+largo	длинный, долгий
+corto	короткий
+liso	прямой (о волосах)
+rizado	кудрявый
+simpático	симпатичный, приятный
+antipático	неприятный
 amable	добрый, вежливый
 inteligente	умный
-divertido / a	весёлый, забавный
-serio / a	серьёзный
-tímido / a	застенчивый
-abierto / a	открытый
-tranquilo / a	спокойный
-trabajador / trabajadora	трудолюбивый
-generoso / a	щедрый
+divertido	весёлый, забавный
+serio	серьёзный
+tímido	застенчивый
+abierto	открытый
+tranquilo	спокойный
+trabajador	трудолюбивый
+generoso	щедрый
 ser	быть (суть, профессия, время)
 llevar	нести, носить (одежду), везти
 parecer	казаться, выглядеть
-el / la estudiante	студент / студентка
-el profesor / la profesora	преподаватель, учитель
-el médico / la médica	врач
-el enfermero / la enfermera	медбрат / медсестра
-el ingeniero / la ingeniera	инженер
-el programador / la programadora	программист
-el abogado / la abogada	адвокат, юрист
-el arquitecto / la arquitecta	архитектор
-el / la periodista	журналист / журналистка
-el camarero / la camarera	официант / официантка
-el cocinero / la cocinera	повар
-el dependiente / la dependienta	продавец / продавщица
-el jefe / la jefa	начальник / начальница
+el estudiante	студент
+la estudiante	студентка
+el profesor	преподаватель, учитель
+la profesora	преподавательница, учительница
+el médico	врач (мужчина)
+la médica	врач (женщина)
+el enfermero	медбрат
+la enfermera	медсестра
+el ingeniero	инженер (мужчина)
+la ingeniera	инженер (женщина)
+el programador	программист
+la programadora	программистка
+el abogado	адвокат, юрист (мужчина)
+la abogada	адвокат, юрист (женщина)
+el arquitecto	архитектор (мужчина)
+la arquitecta	архитектор (женщина)
+el periodista	журналист
+la periodista	журналистка
+el camarero	официант
+la camarera	официантка
+el cocinero	повар (мужчина)
+la cocinera	повар (женщина)
+el dependiente	продавец
+la dependienta	продавщица
+el jefe	начальник
+la jefa	начальница
 el trabajo	работа
 la oficina	офис
 la empresa	компания, фирма
 la reunión	совещание, встреча
 el horario	расписание, график
-la escuela / el colegio	школа
+la escuela	школа
 la universidad	университет
 la clase	урок, занятие, класс
 el curso	курс
 el libro	книга, учебник
-el cuaderno / la libreta	тетрадь, блокнот
+el cuaderno	тетрадь
 el bolígrafo	ручка
 el lápiz	карандаш
 el examen	экзамен
@@ -134,14 +165,16 @@ practicar	практиковаться
 empezar	начинать(ся)
 terminar	заканчивать(ся)
 la casa	дом
-el piso / el apartamento	квартира (также el piso — этаж)
+el piso	квартира
 el edificio	здание
-la habitación / el dormitorio	комната / спальня
+la habitación	комната
+el dormitorio	спальня
 el salón	гостиная
 la cocina	кухня
 el baño	ванная, туалет
 el pasillo	коридор
-el balcón / la terraza	балкон / терраса
+el balcón	балкон
+la terraza	терраса
 el jardín	сад
 el ascensor	лифт
 la escalera	лестница
@@ -197,10 +230,11 @@ la leche	молоко
 el zumo	сок
 el vino	вино
 la cerveza	пиво
-la carta / el menú	меню / комплексный обед
+el menú	меню
 el plato	тарелка, блюдо
 la cuenta	счёт
-el vaso / la taza	стакан / чашка
+el vaso	стакан
+la taza	чашка
 comer	есть, обедать
 beber	пить
 tomar	брать, пить/есть, садиться (в транспорт)
@@ -227,7 +261,8 @@ el restaurante	ресторан
 la cafetería	кафе, кофейня
 el hotel	отель, гостиница
 el museo	музей
-el cine / el teatro	кинотеатр / театр
+el cine	кинотеатр
+el teatro	театр
 la biblioteca	библиотека
 la estación	вокзал, станция
 el aeropuerto	аэропорт
@@ -236,15 +271,17 @@ el mapa	карта
 la esquina	угол (улиц)
 el semáforo	светофор
 el puente	мост
-la derecha / la izquierda	право / лево
-girar / doblar	поворачивать
+la derecha	право
+la izquierda	лево
+girar	поворачивать
 cruzar	переходить, пересекать
 seguir	идти дальше, продолжать
 buscar	искать
 encontrar	находить
 llegar	добираться, прибывать
 Todo recto	Всё время прямо
-A la derecha / A la izquierda	Направо / Налево
+A la derecha	Направо
+A la izquierda	Налево
 Al final de la calle	В конце улицы
 el tren	поезд
 el tren de alta velocidad	скоростной поезд
@@ -262,7 +299,8 @@ el billete de ida y vuelta	билет туда и обратно
 el billete con fecha abierta	билет с открытой датой
 el billete con fecha fija	билет с фиксированной датой
 el billete electrónico	электронный билет
-la primera clase / la segunda clase	первый класс / второй класс
+la primera clase	первый класс
+la segunda clase	второй класс
 la taquilla	билетная касса
 el abono de transporte	проездной абонемент
 el descuento para estudiantes	студенческая скидка
@@ -295,7 +333,7 @@ la música	музыка
 el concierto	концерт
 la película	фильм
 la serie	сериал
-la foto / la fotografía	фотография
+la foto	фотография
 la fiesta	вечеринка, праздник
 el paseo	прогулка
 el juego	игра
@@ -323,14 +361,16 @@ el pantalón	брюки
 los vaqueros	джинсы
 el vestido	платье
 la falda	юбка
-el jersey / el suéter	свитер
+el jersey	свитер
 la chaqueta	куртка, пиджак
 el abrigo	пальто
 el zapato	туфля (туфли, обувь)
 las zapatillas	кроссовки, кеды
 la bota	сапог, ботинок
-el bolso / la mochila	сумка / рюкзак
-el sombrero / la gorra	шляпа / кепка
+el bolso	сумка
+la mochila	рюкзак
+el sombrero	шляпа
+la gorra	кепка
 el precio	цена
 el dinero	деньги
 la tarjeta	банковская карта
@@ -339,18 +379,20 @@ la talla	размер (одежды)
 el número	размер (обуви), номер
 el color	цвет
 el probador	примерочная
-la oferta / las rebajas	акция / распродажа
+la oferta	акция, скидка
+las rebajas	распродажа
 el regalo	подарок
-el recibo / el tique	чек
-blanco / a	белый
-negro / a	чёрный
-rojo / a	красный
+el recibo	чек
+blanco	белый
+negro	чёрный
+rojo	красный
 azul	синий, голубой
 verde	зелёный
-amarillo / a	жёлтый
+amarillo	жёлтый
 gris	серый
 marrón	коричневый
-naranja / rosa	оранжевый / розовый
+naranja	оранжевый
+rosa	розовый
 vender	продавать
 pagar	платить
 costar	стоить
@@ -360,7 +402,8 @@ gastar	тратить (деньги, время)
 el cuerpo	тело
 la cabeza	голова
 la cara	лицо
-la oreja / el oído	ухо (внешнее) / ухо (внутреннее, слух)
+la oreja	ухо (внешнее)
+el oído	ухо (внутреннее), слух
 la nariz	нос
 la boca	рот
 el diente	зуб
@@ -377,9 +420,10 @@ la salud	здоровье
 el dolor	боль
 la fiebre	температура, жар
 la tos	кашель
-el resfriado / la gripe	простуда / грипп
+el resfriado	простуда
+la gripe	грипп
 la alergia	аллергия
-el medicamento / la medicina	лекарство
+el medicamento	лекарство
 la pastilla	таблетка
 la receta	рецепт (от врача или кулинарный)
 la cita	запись к врачу, встреча
@@ -420,59 +464,59 @@ hacer	делать
 brillar	светить, сиять
 soplar	дуть (о ветре)
 ¿Qué tiempo hace?	Какая погода?
-Hace buen / mal tiempo	Хорошая / плохая погода
-Está nublado / despejado	Облачно / ясно
+Hace buen tiempo	Хорошая погода
+Hace mal tiempo	Плохая погода
+Está nublado	Облачно
+Está despejado	Ясно
 Hace fresco	Прохладно
 grande	большой
-pequeño / a	маленький
-bueno / a	хороший
-malo / a	плохой
-bonito / a	красивый
-feo / a	некрасивый
-nuevo / a	новый
-viejo / a	старый
-caro / a	дорогой
-barato / a	дешёвый
+pequeño	маленький
+bueno	хороший
+malo	плохой
+bonito	красивый
+feo	некрасивый
+nuevo	новый
+caro	дорогой
+barato	дешёвый
 fácil	лёгкий, простой
 difícil	трудный, сложный
 interesante	интересный
-aburrido / a	скучный
+aburrido	скучный
 importante	важный
 normal	обычный
-rápido / a	быстрый
-lento / a	медленный
-largo / a	длинный, долгий
-corto / a	короткий
-ancho / a	широкий
-estrecho / a	узкий
-limpio / a	чистый
-sucio / a	грязный
-cerrado / a	закрытый
-lleno / a	полный
-vacío / a	пустой
+rápido	быстрый
+lento	медленный
+ancho	широкий
+estrecho	узкий
+limpio	чистый
+sucio	грязный
+cerrado	закрытый
+lleno	полный
+vacío	пустой
 caliente	горячий
-frío / a	холодный
-duro / a	твёрдый, тяжёлый
-blando / a	мягкий
-pesado / a	тяжёлый (по весу)
-ligero / a	лёгкий (по весу)
-cómodo / a	удобный
-incómodo / a	неудобный
-seguro / a	безопасный, уверенный
-peligroso / a	опасный
-claro / a	светлый, ясный
-oscuro / a	тёмный
-contento / a / feliz	довольный / счастливый
+frío	холодный
+duro	твёрдый, тяжёлый
+blando	мягкий
+pesado	тяжёлый (по весу)
+ligero	лёгкий (по весу)
+cómodo	удобный
+incómodo	неудобный
+seguro	безопасный, уверенный
+peligroso	опасный
+claro	светлый, ясный
+oscuro	тёмный
+contento	довольный
+feliz	счастливый
 triste	грустный
-cansado / a	уставший
-descansado / a	отдохнувший
-ocupado / a	занятой
+cansado	уставший
+descansado	отдохнувший
+ocupado	занятой
 libre	свободный
-enfermo / a	больной
-sano / a	здоровый
-nervioso / a	нервный, взволнованный
-listo / a	готовый
-perdido / a	растерянный, заблудившийся
+enfermo	больной
+sano	здоровый
+nervioso	нервный, взволнованный
+listo	готовый
+perdido	растерянный, заблудившийся
 haber	иметься, существовать
 venir	приходить, приезжать
 dar	давать
@@ -482,7 +526,6 @@ preferir	предпочитать
 saber	знать (факт), уметь
 pensar	думать, планировать
 creer	считать, верить
-entender / comprender	понимать
 recordar	помнить
 olvidar	забывать
 oír	слышать
